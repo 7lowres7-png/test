@@ -1,17 +1,4 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Source code and config files should not be ignored
+# The deleted files README.md and game_2_5d.py are source files that should remain tracked
 ```
